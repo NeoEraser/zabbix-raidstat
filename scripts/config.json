@@ -1,0 +1,9 @@
+{
+    "vendors": {
+        "adaptec": "C:\\Program Files\\Adaptec\\arcconf\\arcconf.exe",
+        "hp": "C:\\Program Files\\Smart Storage Administrator\\ssacli\\bin\\ssacli.exe",
+        "marvell": "C:\\Program Files\\Marvell\\mvcli\\mvcli.exe",
+        "megacli": "C:\\Program Files (x86)\\MegaRAID\\MegaCli\\MegaCli64.exe",
+        "sas2ircu": "C:\\Program Files\\SAS2IRCU\\sas2ircu.exe"
+    }
+}
